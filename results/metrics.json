@@ -1,0 +1,73 @@
+{
+  "episodes": 30000,
+  "test_days": 30,
+  "comfort_weight_usd_per_Kh": 5.0,
+  "controllers": {
+    "Rule-based BMS": {
+      "cost": 36.65688265216815,
+      "chiller_kwh": 80.43389299716402,
+      "comfort_kh": 3.557921280541067,
+      "violations": 0.0,
+      "objective": 54.44648905487348,
+      "train_violations_total": 0
+    },
+    "MPC (perfect forecast)": {
+      "cost": 36.328705086594866,
+      "chiller_kwh": 79.51187408772084,
+      "comfort_kh": 0.0,
+      "violations": 0.0,
+      "objective": 36.328705086594866,
+      "train_violations_total": 0
+    },
+    "Plain Q-learning": {
+      "cost": 40.54784216604017,
+      "chiller_kwh": 78.3213676345354,
+      "comfort_kh": 4.230631952307472,
+      "violations": 3.6,
+      "objective": 61.70100192757753,
+      "train_violations_total": 266726
+    },
+    "Shielded Q-learning (safe RL)": {
+      "cost": 42.39966472222204,
+      "chiller_kwh": 81.41242273087272,
+      "comfort_kh": 0.20133408558166063,
+      "violations": 0.0,
+      "objective": 43.406335150130346,
+      "train_violations_total": 0
+    }
+  },
+  "system_identification": {
+    "params": {
+      "Ca": {
+        "true": 6000000.0,
+        "fitted": 6152213.803129008,
+        "error_pct": 2.5368967188168057
+      },
+      "Cm": {
+        "true": 60000000.0,
+        "fitted": 141669231.6124459,
+        "error_pct": 136.11538602074313
+      },
+      "Rao": {
+        "true": 0.0022222222222222222,
+        "fitted": 0.0020029108357019917,
+        "error_pct": -9.86901239341037
+      },
+      "Ram": {
+        "true": 0.0004,
+        "fitted": 0.0003434332843224238,
+        "error_pct": -14.141678919394051
+      }
+    },
+    "validation_rmse_K": {
+      "same_regime": {
+        "grey_box_2R2C": 0.4755847779988253,
+        "black_box_ARX": 0.3708287341215415
+      },
+      "heat_wave_new_setpoints": {
+        "grey_box_2R2C": 0.32129073505403943,
+        "black_box_ARX": 1.1664377916350288
+      }
+    }
+  }
+}

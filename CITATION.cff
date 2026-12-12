@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "safe-rl-building-hvac: Safe reinforcement learning for building HVAC and battery control with real equipment limits"
+authors:
+  - family-names: Hussain
+    given-names: Farrukh
+version: 1.0.0
+date-released: 2026-12-12
+license: MIT
+repository-code: "https://github.com/farrukhhussai/safe-rl-building-hvac"
