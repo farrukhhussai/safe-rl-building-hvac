@@ -127,6 +127,6 @@ tests/                       physics, constraint accounting, shield, identificat
 
 **Farrukh Hussain**, MEng. Electrical engineer with 10+ years on PLC/SCADA, BMS interfaces, chiller and HVAC electrical design, and power distribution, now working on safe, data-driven control for building energy systems.
 
-[Portfolio](https://farrukhhussai.github.io/) · [LinkedIn](https://www.linkedin.com/in/farrukh-hussain-14415647/) · [Kaggle](https://www.kaggle.com/farrukhhussai) · [More Electrical × AI projects](https://github.com/farrukhhussai/electrical-ai-projects)
+[Portfolio](https://farrukhhussai.github.io/) · [LinkedIn](https://www.linkedin.com/in/farrukh-hussain-eng/) · [Kaggle](https://www.kaggle.com/farrukhhussai) · [More Electrical × AI projects](https://github.com/farrukhhussai/electrical-ai-projects)
 
 If you use this code, please cite it with the details in `CITATION.cff`. MIT licence.
